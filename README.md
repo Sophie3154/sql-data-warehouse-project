@@ -90,5 +90,5 @@ sql-data-warehouse-project/
 │   ├── bronze/             
 │   ├── silver/             
 │   └── gold/               
-└── 04_tests/ 
+└── tests/ 
 ```
