@@ -74,4 +74,28 @@ This is a guided learning project based on the tutorial by Data with Baraa.
 
 **Tutorial:** SQL Full Course for Beginners (30 Hours) – From Zero to Hero
 
-**Link:** https://www.youtube.com/watch?v=SSKVgrwhzus
+**YouTube Link:** https://www.youtube.com/watch?v=SSKVgrwhzus
+
+**GitHubLink:** https://github.com/DataWithBaraa/sql-data-warehouse-project 
+
+## Project Structure
+
+sql-data-warehouse-project/
+│
+├── datasets/
+│   ├── source_crm/
+│   └── source_erp/
+│
+|── docs/
+|
+├── scripts/
+│   ├── bronze/
+│   ├── silver/
+│   ├── gold/
+│   └── analytics/
+│
+├── tests/
+│
+|── LICENSE
+|
+└── README.md
