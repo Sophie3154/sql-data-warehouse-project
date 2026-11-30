@@ -17,7 +17,7 @@ The project provided hands-on experience with SQL Server, data engineering conce
 - Develop analytical SQL queries to explore business data.
 - Identify trends, patterns, and actionable business insights.
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
 - SQL Server
 - SQL Server Management Studio (SSMS)
