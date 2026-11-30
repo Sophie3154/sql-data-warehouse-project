@@ -80,22 +80,15 @@ This is a guided learning project based on the tutorial by Data with Baraa.
 
 ## Project Structure
 
-sql-data-warehouse-project/
-│
-├── datasets/
-│   ├── source_crm/
-│   └── source_erp/
-│
-|── docs/
-|
-├── scripts/
-│   ├── bronze/
-│   ├── silver/
-│   ├── gold/
-│   └── analytics/
-│
-├── tests/
-│
-|── LICENSE
-|
-└── README.md
+```
+sql-data-warehouse-project/             
+├── datasets/            
+│   ├── source_crm/         
+│   └── source_erp/         
+├── docs/                
+├── scripts/              
+│   ├── bronze/             
+│   ├── silver/             
+│   └── gold/               
+└── 04_tests/ 
+```
